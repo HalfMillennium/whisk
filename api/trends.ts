@@ -28,7 +28,7 @@ const TTL_MS = 1000 * 60 * 60 * 3; // 3h — matches the client cache + s-maxage
 // trend whose title OR associated news headlines match the blocklist, server-
 // side, before the client ever sees the feed. Re-exported here so existing
 // consumers (tests) keep their import path.
-import { isSafeTrend, cleanTrends } from '../src/lib/safety.ts';
+import { isSafeTrend, cleanTrends } from '../src/lib/safety.js';
 export { isSafeTrend, cleanTrends };
 
 // Module-scoped in-memory cache. Serverless instances are ephemeral, so the
