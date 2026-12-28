@@ -2,6 +2,10 @@
 
 A discovery engine for Wikipedia. Where Wikipedia answers *"what is this?"*, whisk answers *"what else is connected to this, and what should I read next?"* — natural-language search that returns clustered results (People / Events / Places / Concepts / Deep cuts), rabbit-hole trails between topics, an article intelligence dossier with source-quality signals, and local collections for saving what you find.
 
+**[Try it at whisk.fyi](https://whisk.fyi)**
+
+![The whisk home page with "scientists mocked for being right" typed into the search box](docs/images/screenshot.png)
+
 whisk never competes with Wikipedia as an encyclopedia: every page links back to its source, and all content is attributed (Wikipedia, CC BY-SA 4.0).
 
 ## Stack
